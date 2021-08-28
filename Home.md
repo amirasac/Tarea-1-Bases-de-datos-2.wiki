@@ -1,5 +1,7 @@
 # Creación paso a paso de la REST API en Ubuntu
 
+[Prueba de funcionalidad del REST API](https://youtu.be/ESY9qBjISYY)
+
 ## Instalación de nodejs en Ubuntu
 
 Abrimos la terminal e ingresamos lo siguiente: 
